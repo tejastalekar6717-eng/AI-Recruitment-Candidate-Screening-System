@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+python-multipart
+pypdf
+python-docx
+psycopg[binary]
+redis
+langgraph
+langchain-core
+langchain-groq>=0.3.8
+chromadb
