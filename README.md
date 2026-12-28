@@ -676,8 +676,8 @@ BBA (Computer Application) Graduate | Aspiring Data Scientist & Data Analyst
 
 **Connect with me:**
 
-- GitHub: https://github.com/tusharmangrule1112
-- LinkedIn: https://www.linkedin.com/in/tushar-mangarule
+
+- LinkedIn: 
 
 ---
 
